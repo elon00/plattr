@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms plattr_reentrancy_blocked
+#print axioms plattr_underpaid_rejected
+#print axioms plattr_zero_owner_rejected
+#print axioms plattr_mint_preserves_cap
+#print axioms plattr_mint_conserves_supply_diff
+end LeanVerify
